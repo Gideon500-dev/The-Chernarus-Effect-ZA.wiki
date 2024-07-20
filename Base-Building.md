@@ -1,1 +1,1 @@
-``````````````**BASE BUILDING GUIDE**``````````````
+**BASE BUILDING GUIDE**
